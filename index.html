@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Smile Dental Studio | Modern Dentistry, Redefined</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+    background: #0a0a0a;
+    color: #f5f5f7;
+    overflow-x: hidden;
+  }
+  .nav {
+    position: fixed; top:0; left:0; right:0; z-index: 100;
+    display:flex; justify-content:space-between; align-items:center;
+    padding: 22px 6%;
+    backdrop-filter: blur(20px);
+    background: rgba(10,10,10,0.6);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .logo { font-weight:700; font-size:1.2rem; letter-spacing:-0.5px; }
+  .logo span { color:#5ec8f8; }
+  .nav a {
+    color:#f5f5f7; text-decoration:none; font-size:0.95rem; margin-left:32px; opacity:0.85;
+    transition:0.2s;
+  }
+  .nav a:hover { opacity:1; }
+  .cta-btn {
+    background:#5ec8f8; color:#0a0a0a !important; padding:10px 22px; border-radius:100px;
+    font-weight:600; margin-left:32px !important;
+  }
+  .hero {
+    min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center;
+    text-align:center; padding: 140px 6% 80px;
+    background: radial-gradient(ellipse at top, rgba(94,200,248,0.15), transparent 60%);
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+    font-weight:700; letter-spacing:-2px; line-height:1.05;
+    max-width: 900px;
+  }
+  .hero h1 .accent { color:#5ec8f8; }
+  .hero p {
+    margin-top:24px; font-size:1.25rem; color:#a1a1a6; max-width:600px; line-height:1.5;
+  }
+  .hero-buttons { margin-top:40px; display:flex; gap:16px; }
+  .btn-primary {
+    background:#5ec8f8; color:#0a0a0a; padding:16px 32px; border-radius:100px;
+    font-weight:600; text-decoration:none; font-size:1rem; transition:0.2s;
+  }
+  .btn-primary:hover { transform:scale(1.04); }
+  .btn-secondary {
+    background:rgba(255,255,255,0.08); color:#f5f5f7; padding:16px 32px; border-radius:100px;
+    font-weight:600; text-decoration:none; font-size:1rem; border:1px solid rgba(255,255,255,0.15);
+    transition:0.2s;
+  }
+  .btn-secondary:hover { background:rgba(255,255,255,0.14); }
+  .section {
+    padding: 100px 6%; max-width:1200px; margin:0 auto;
+  }
+  .section-title {
+    font-size:clamp(1.8rem,4vw,2.8rem); font-weight:700; letter-spacing:-1px; margin-bottom:16px;
+  }
+  .section-sub { color:#a1a1a6; font-size:1.1rem; max-width:600px; margin-bottom:60px; }
+  .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; }
+  .card {
+    background:linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+    border:1px solid rgba(255,255,255,0.08); border-radius:20px; padding:36px;
+    transition:0.3s;
+  }
+  .card:hover { transform:translateY(-6px); border-color:rgba(94,200,248,0.4); }
+  .card .icon { font-size:2rem; margin-bottom:20px; }
+  .card h3 { font-size:1.25rem; margin-bottom:12px; font-weight:600; }
+  .card p { color:#a1a1a6; font-size:0.95rem; line-height:1.6; }
+  .stats {
+    display:flex; justify-content:center; gap:80px; flex-wrap:wrap;
+    padding:80px 6%; border-top:1px solid rgba(255,255,255,0.08); border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .stat h2 { font-size:3rem; font-weight:700; color:#5ec8f8; }
+  .stat p { color:#a1a1a6; margin-top:8px; }
+  .cta-section {
+    text-align:center; padding:120px 6%;
+    background: radial-gradient(ellipse at bottom, rgba(94,200,248,0.12), transparent 60%);
+  }
+  .cta-section h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:700; letter-spacing:-1px; margin-bottom:20px; }
+  .cta-section p { color:#a1a1a6; font-size:1.15rem; margin-bottom:40px; }
+  footer {
+    text-align:center; padding:40px 6%; color:#6e6e73; font-size:0.85rem;
+    border-top:1px solid rgba(255,255,255,0.08);
+  }
+  @media (max-width:768px){
+    .nav a:not(.cta-btn){ display:none; }
+    .stats { gap:40px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="logo">Bright<span>Smile</span> Studio</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#" class="cta-btn">Book Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Dentistry that feels <span class="accent">effortless.</span></h1>
+  <p>Modern care, same-day appointments, and a team that actually listens. Welcome to a dental experience built around you.</p>
+  <div class="hero-buttons">
+    <a href="#" class="btn-primary">Book an Appointment</a>
+    <a href="#services" class="btn-secondary">Explore Services</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat"><h2>4.9★</h2><p>Patient Rating</p></div>
+  <div class="stat"><h2>12k+</h2><p>Smiles Treated</p></div>
+  <div class="stat"><h2>15 min</h2><p>Avg. Wait Time</p></div>
+</div>
+
+<section class="section" id="services">
+  <h2 class="section-title">Everything your smile needs</h2>
+  <p class="section-sub">From routine cleanings to complete smile makeovers — all under one roof.</p>
+  <div class="grid-3">
+    <div class="card">
+      <div class="icon">🦷</div>
+      <h3>General Dentistry</h3>
+      <p>Cleanings, exams, and preventive care to keep your smile healthy year-round.</p>
+    </div>
+    <div class="card">
+      <div class="icon">✨</div>
+      <h3>Cosmetic Dentistry</h3>
+      <p>Veneers, whitening, and smile makeovers designed with precision and artistry.</p>
+    </div>
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Same-Day Care</h3>
+      <p>Emergency and urgent appointments available — because pain can't wait.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <h2 class="section-title">Why patients choose us</h2>
+  <p class="section-sub">A modern practice built on comfort, transparency, and real results.</p>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Online Booking</h3>
+      <p>Schedule in seconds — no phone calls, no waiting on hold.</p>
+    </div>
+    <div class="card">
+      <h3>Transparent Pricing</h3>
+      <p>Know your costs upfront. No surprises, ever.</p>
+    </div>
+    <div class="card">
+      <h3>Comfort-First Care</h3>
+      <p>A calming environment designed to ease dental anxiety.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Your best smile starts today.</h2>
+  <p>Book your first visit and experience dentistry done right.</p>
+  <a href="#" class="btn-primary">Schedule Your Visit</a>
+</section>
+
+<footer>
+  © 2026 Bright Smile Dental Studio · Demo site built by DentaScale
+</footer>
+
+</body>
+</html>
